@@ -1,16 +1,16 @@
 //
 //  Finance_GazerApp.swift
-//  Finance Gazer
-//
-//  Created by Simon Bakhanets on 31.12.2025.
+//  FinanceGaze
 //
 
 import SwiftUI
 
 @main
-struct Finance_GazerApp: App {
+struct FinanceGazeApp: App {
     var body: some Scene {
         WindowGroup {
+            // Всегда показываем ContentView
+            // Он сначала проверит сервер, потом решит что показать
             ContentView()
         }
     }
